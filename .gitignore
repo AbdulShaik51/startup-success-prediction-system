@@ -13,7 +13,7 @@ logs/
 
 #datasets
 dataset.csv
-
+*.csv
 
 # =========================
 # Environment Variables
