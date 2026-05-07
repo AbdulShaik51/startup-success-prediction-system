@@ -5,6 +5,8 @@ import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 from groq import Groq
+from dotenv import load_dotenv
+import os
 
 st.set_page_config(page_title="Startup Success Prediction", layout="wide")
 
@@ -211,7 +213,7 @@ with tab2:
     st.pyplot(fig)
 with tab3:
     client = Groq(
-        api_key="Grok_API_KEY"  # store safely in Streamlit secrets
+        api_key=os.getenv("GROQ_API_KEY")  # store safely in Streamlit secrets
         )
     def groq_reasoning(
             funding_rounds,
