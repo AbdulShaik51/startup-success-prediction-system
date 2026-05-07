@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from groq import Groq
 from dotenv import load_dotenv
 import os
-
+load_dotenv()
 st.set_page_config(page_title="Startup Success Prediction", layout="wide")
 
 @st.cache_resource
