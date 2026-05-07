@@ -12,7 +12,7 @@ env/
 logs/
 
 #datasets
-.csv
+dataset.csv
 
 
 # =========================
