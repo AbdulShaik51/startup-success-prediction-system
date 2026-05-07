@@ -1,0 +1,36 @@
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+.env/
+.envrc
+.venv/
+ENV/
+env/
+
+logs/
+
+
+
+
+
+# =========================
+# Environment Variables
+# =========================
+.env
+*.env
+
+# =========================
+# Streamlit / Gradio
+# =========================
+.streamlit/
+gradio_cached_examples/
+
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+*.tmp
